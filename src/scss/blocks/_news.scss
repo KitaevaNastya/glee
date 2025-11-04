@@ -1,0 +1,100 @@
+
+.news{
+    position: relative;
+    &__inner{
+        padding: 57px 192px 0;
+    }
+    &__wrapper{
+        justify-content: space-between;
+        padding-left: 0;
+        display: flex;
+        align-items: center;
+    }
+    &__btn{
+        position: relative;
+        width: 110px;
+        height: 36px;
+        border-radius: 30px;        
+        background-color: $bgc-blue;
+        padding: 9px 13px;
+        cursor: pointer;
+        @extend %dmsans-700;
+        color: $main;
+        &::before{
+            content: '>';
+            position: absolute;
+            right: 18px;
+        }
+    }
+    .title{
+        text-align: start;
+    }
+    &__items{
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+    }
+    &__item{
+        background-color: #fff;
+        z-index: 2;
+        position: relative;
+        width: 370px;
+        height: 420px;
+        margin-top: 44px;
+
+       &-img{
+           width: 370px;
+           height: 250px;
+           border-radius: 5px;
+       } 
+       &-btn{
+        position: absolute;
+        width: 100px;
+        height: 30px;
+        @extend %btn;
+        padding: 0 27px;
+        border-radius: 30px;
+        text-align: center;
+        left: 28px;
+        top: 232px;
+       }
+       &-text{
+        @extend %rubik-500;
+        font-size: 18px;
+        min-height: 80px;
+        margin: 35px 30px 18px;
+        border-bottom: 1px solid #e0e0e0;
+       }
+    }
+    &__info{
+        display: flex;
+        max-height: 65px;
+        margin-left: 30px;
+        gap: 30px;
+        &-date, &-author{ 
+            text-transform: uppercase;
+            @extend %dmsans-400;
+        }
+
+    }
+}
+.partners{
+    z-index: -1;
+    padding: 0 0 37px;
+    &__items{
+        padding-top: 170px;
+        margin: 0 192px;
+        position: relative;
+        height: 270px;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 0 50px 0 83px;
+    }
+        &__bgi-img{
+            width: 100%;
+            height: 440px;
+            position: absolute;
+            transform: translateY(-170px);
+        }
+}

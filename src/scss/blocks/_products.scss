@@ -1,0 +1,130 @@
+.products{
+    margin: 57px 0;
+    &__inner{
+     margin: 57px 0;
+    }
+    &__filter{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin: 35px 0 80px;
+    }
+    .products__list{
+        color: $noaccent;
+        &:hover{
+            @extend %rubik-500;
+            color: $title;
+        }
+    }
+    &__cards{
+        display: grid;
+        grid-template-columns: repeat(4, 270px);
+        grid-template-rows: repeat(2, 380px);
+        grid-gap: 30px;
+        justify-content: center
+    }
+    &__card{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 0 30px;
+        background-color: rgb(255, 255, 255);
+        box-shadow: 0px 6px 47px 3px rgba(37, 37, 37, 0.05);
+        text-align: center;
+    }
+    &__img-box{
+        height: 270px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        max-width: 270px;
+        position: relative;
+        overflow: hidden;
+    }
+    &__img{
+        object-fit: contain;
+    }
+    &__link-box{
+        display: flex;
+        position: absolute;
+        bottom: 42px;
+        gap: 15px;
+        transform: translateY(300%);
+        transition: all .3s;
+        }
+    .products__img-box{
+        &:hover{
+            .products__link-box{
+                transform: translateY(0%);
+            }
+        }
+    }
+    &__link{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #fff;
+        box-shadow: 0px 6px 47px 3px rgba(37, 37, 37, 0.05);
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        transition: all .3s;
+        &:hover{
+            background-color: $accent;
+            path{
+                fill: #fff;
+            }
+        }
+    }
+    &__title{
+        @extend %rubik-500;
+    }
+    &__price{
+        margin-top: 15px;
+        color: $accent;
+        @extend %rubik-500;
+    }
+}
+
+.description{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 180px 0 100px;
+    &__more{
+        position: relative;
+        width: 870px;
+        height: 390px;
+        background-color: $bgc;
+    }
+    &__img{
+        position: absolute;
+        top: -87px;
+        left: 64px;
+    }
+    &__wrapper{
+        margin: 102px 20px 0 348px;
+    }
+    &__title{
+        @extend %dmsans-700;
+        font-size: 26px;
+        margin-bottom: 16px;
+    }
+    &__text{
+        @extend %rubik-400;
+        font-size: 16px;
+        line-height: 28px;
+    }
+    &__button{
+        display: block;
+        margin-top: 25px;
+        padding: 23px 0 0 19px;
+        width: 184px;
+        height: 64px;
+        border: 1px solid #b3b7b5;
+        border-radius: 5px;
+        @extend %rubik-500;
+        font-size: 15px;
+        color: $main;
+    }
+}

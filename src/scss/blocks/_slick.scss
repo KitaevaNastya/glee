@@ -1,0 +1,129 @@
+.top-slider{
+    background-color: #fcd7b6;
+    &__content{
+        position: relative;
+    }
+    &__items{
+        position: absolute;
+        top: 220px;
+        left: 300px;
+    }
+    &__title{
+        max-width: 500px;
+        @extend %rubik-500;
+        font-size: 72px;
+        line-height: 65PX;
+        color: $main;
+        margin-bottom: 40px;
+        text-transform: uppercase;
+
+    }
+    &__text{
+        max-width: 370px;
+        @extend %rubik-400;
+        font-size: 18px;
+        margin-bottom: 40px;
+    }
+    &__link{
+        display: block;
+        background-color: $accent;
+        font-size: 15px;
+        color: #fff;
+        width: 200px;
+        height: 60px;
+        padding: 20px 100px 20px 25px;
+        position: relative;
+        cursor: pointer;
+        &::after{
+            content: '';
+            position: absolute;
+            background-image: url('../../img/slider/arrow-white.svg');
+            width: 22px;
+            height: 9px;
+            right: 22px;
+            top: 24px;
+        }
+    }
+    // .slick-list{
+    //     margin-bottom: 45px;
+    // }
+
+    .slick-dots{
+        display: flex;
+        justify-content: center;
+        position: absolute;
+        right: 50%;
+        bottom: 40px;
+        transform: translateX(50%);
+        li{
+            padding: 0 11px;
+            button{
+                height: 30px;
+                width: 30px;
+                border-radius: 50%;
+                border: none;
+                background-color: #fde3cc;
+                @extend %rubik-500;
+                font-size: 11px;
+                color: #243f4d;
+            }
+            &.slick-active{
+                button{
+                    background-color: #fff;
+                }
+            }
+        }
+    }
+}
+.info{
+    &__inner{
+        display: flex;
+        justify-content: space-between;
+        padding: 50px 150px;
+        background-color: #fef7f0;
+    }
+    &__item{
+        display: flex;
+        justify-content: start;
+        min-width: 300px;
+        position: relative;
+
+    }
+    &__title{
+        @extend %dmsans-700;
+        font-size: 18px;
+        margin-bottom: 8px;
+        // line-height: 40px;
+        color: #414141;
+    }
+    &__text{
+        @extend %dmsans-400;
+        font-size: 16px;
+        line-height: 30px;
+        color: #585858;
+    }
+    svg{
+        margin-right: 30px;
+        position: relative;
+    }
+    .circle1::before{
+        content: '';
+        position: absolute;
+        height: 20px;
+        width: 20px;
+        border-radius: 50%;
+        background-color: #dfe3e2;
+        top: 32px;
+        left:35px;
+    }
+    .circle2::before{
+        content: '';
+        position: absolute;
+        height: 20px;
+        width: 20px;
+        border-radius: 50%;
+        background-color: #dfe3e2;
+        top: 16px;
+        left:39px;
+    }
+}

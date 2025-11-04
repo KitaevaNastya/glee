@@ -1,0 +1,53 @@
+.modal{
+    width: 470px;
+    margin: 120px auto;
+    &__links{
+        text-align: center;
+        margin-bottom: 40px;
+    }
+    &__link{
+        margin: 0 20px;
+        color: $noaccent;
+        text-transform: uppercase;
+        &--active{
+            border-bottom: 1px solid $main;
+            color: $main;
+        }
+    }
+    &__input{
+        display: block;
+        width: 100%;
+        margin: 15px 0 30px;
+        height: 60px;
+        padding: 0 15px;
+        border: 1px solid $bgc;
+    }
+    &__label{
+        color: $noaccent;
+        margin-bottom: 15px;
+    }
+    &__btn{
+        width: 100%;    
+        height: 60px;
+        background-color: $accent;
+        border: none;
+        color: #fff;
+        margin-bottom: 15px;
+        text-transform: uppercase;
+    }
+    &__choice{
+        display: flex;
+    }
+    &__agree{
+        color: $main;
+        display: block;
+        margin: 15px 0;
+    }
+    &__error{
+        display: block;
+        margin-left: 155px;
+    }
+}
+ .bgc2{
+    background-color: $bgc;
+ }

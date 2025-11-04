@@ -1,0 +1,19 @@
+.information{
+    margin: 100px 0 37px;
+    &__inner{
+        padding: 0 354px;
+    }
+    &__title{
+        @extend %rubik-500;
+        font-size: 24px;
+        line-height: 40px;
+        color: $main;
+    }
+    &__text{
+        @extend %rubik-400;
+        font-size: 16px;
+        line-height: 30px;
+        color: $main;
+    }
+    
+}

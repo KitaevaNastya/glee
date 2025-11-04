@@ -1,0 +1,162 @@
+.blog{
+    &__inner{
+        display: flex;
+        justify-content: center;
+        padding: 120px 201px;
+        gap: 69px;
+    }
+    &__wrapper{
+        width: 825px;
+    }
+    &__item{
+        &-img{
+            margin-bottom: 10px;
+            min-height: 495px;
+            img{
+                object-fit: contain;
+                height: 100%;
+            }
+        }
+        &-title, &-text{
+            padding: 9px 0;
+            @extend %rubik-400;
+            font-size: 36px;
+        }
+        &-text{
+            font-size: 16px;
+            line-height: 33px;
+        }
+        &-btn{
+            display: block;
+            margin: 8px 0 50px;
+            width: 180px;
+            height: 60px;
+            border: 1px solid $accent;
+            background-color: #fff;
+            color: $accent;
+            text-align-last: left;
+            padding: 19px 75px 22px 19px;
+            position: relative;
+            &::after{
+                content: '';
+                position: absolute;
+                right: 23px;
+                top: 50%;
+                transform: translateY(-50%);
+                width: 23px;
+                height: 10px;
+                background-image: url(../../img/arrow-blue.svg);
+            }
+        }
+    }
+    &__sidebar{
+        width: 270px;
+        &-title{
+            margin-bottom: 30px;
+            @extend %dmsans-700;
+            font-size: 18px;text-transform: uppercase;
+        }
+        &-filter{
+            padding: 15px;
+            position: relative;
+            font-size: 16px;
+            &:hover{
+                background-color: $accent;
+            }
+            &::after{
+                content: '';
+                position: absolute;
+                top: 50%;
+                transform: translateY(-50%);
+                right: 22px;
+                width: 6px;
+                height: 11px;
+                background-image: url(../../img//next.png);
+            }
+        }
+        &-posts{
+            margin: 40px 0;
+        }
+        &-item{
+            display: flex;
+            margin-bottom: 16px;
+            gap: 16px;
+            img{
+                height: 70px;
+                width: 70px;
+                object-fit: contain;
+            }
+        }
+        &-descr{
+            width: 185px;
+            padding: 6px 0;
+        }
+        &-recent{
+            margin-bottom: 11px;
+            @extend %rubik-400;
+            font-size: 14px;
+            line-height: 18px;
+        }
+        &-date{
+            font-size: 12px;
+            color: $noaccent;
+        }
+    }
+    &__search{
+        &-form{
+            display: flex;
+            justify-content: center;
+            margin-bottom: 32px;
+        }
+        &-input{
+            width: 220px;
+            height: 40px;
+            border: 1px solid $bgc;
+            color: $noaccent;
+            font-size: 12px;
+        }
+        &-btn{
+            width: 46px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: $bgc;
+            border: none;
+        }
+    }
+    // &__filter{
+    //      &-label{
+    //         display: flex;
+    //         justify-content: space-between;
+    //         align-items: center;
+    //         cursor: pointer;
+    //     }
+    //     &-box{
+    //         height: 45px;
+    //         width: 100%;
+    //         position: relative;
+    //         &::after{
+    //             content: '';
+    //             position: absolute;
+    //             right: 22px;
+    //             top: 15px;
+    //             width: 6px;
+    //             height: 11px;
+    //             background-image: url(../../img//next.png);
+    //         }
+    //     }
+    //     &-input{
+    //         @extend %checkbox-hidden;
+    //         &:checked + .blog__filter-box{
+    //             background-color: $bgc;
+    //         }
+    //     }
+    //     &-text{
+    //         display: inline-block;
+    //         padding: 10px 20px 0 15px;
+    //     }
+    // }
+    
+}
+

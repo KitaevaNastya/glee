@@ -1,0 +1,100 @@
+@import 'libs/jquery.formstyler';
+@import 'libs/ion.rangeSlider';
+@import 'libs/slick';
+
+@import 'vars';
+@import 'fonts';
+@import 'reset';
+@import 'rateyo';
+@import 'blocks/slick';
+@import 'blocks/header';
+@import 'blocks/breadcrumbs';
+@import 'blocks/news';
+@import 'blocks/products';
+@import 'blocks/video-promo';
+@import 'blocks/terms';
+@import 'blocks/modal';
+@import 'blocks/contact';
+@import 'blocks/about';
+@import 'blocks/blog';
+@import 'blocks/shop';
+@import 'blocks/details';
+@import 'blocks/footer';
+
+
+
+html, 
+body{
+    height: 100%;
+}
+
+body{
+    @extend %rubik-400;
+    color: $main;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.main{
+    flex-grow: 1;
+}
+.container{
+    max-width: 1770px;
+    margin: 0 15px;
+}
+
+a{
+    text-decoration: none;
+    color: $main;
+}
+
+.title{
+    @extend %dmsans-700;
+    font-size: 36px;
+    color: #191919;
+    text-align: center;
+}
+
+.pagination{
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        &__list{
+            display: flex;
+             gap: 15px;
+        }
+        &__link,&__btn{
+            bottom: 50px;
+            width: 50px;
+            height: 50px;
+            border: 1px solid $accent;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            &--active{
+                background-color: $accent;
+                font-size: 15px;
+                color: #fff;
+            }
+        }
+        &__btn{
+            width: 75px;
+        }
+    }
+.pageup{
+    display: none;
+    position: fixed;
+    padding: 8px 0 0 10px;
+    right: 20px;
+    bottom: 80px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #edf1f4;
+    z-index: 250;
+    path{
+        fill: #fff;
+    }
+}
+@import 'media'; 

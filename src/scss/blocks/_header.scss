@@ -1,0 +1,93 @@
+.header{
+    padding: 55px 0;
+    &__inner{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .menu{
+        &__list{
+        display: flex;
+        gap: 33px;
+        z-index: 100;
+        }
+        &__link{
+            @extend %rubik-400;
+            font-size: 18px;
+            color: $main;
+            padding-bottom: 2px;
+            transition: all 0.3s;
+            &:hover{
+                @extend %rubik-500;
+                color: $title;
+                border-bottom: 1px solid $title;
+            }
+        }
+        &__link--active{
+            @extend %rubik-500;
+            color: $title;
+            border-bottom: 1px solid $title;
+        }
+    }
+    .user-nav{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 45px;
+        z-index: 10;
+        &__link{
+            position: relative;
+            display: block;
+            height: 22px;
+            width: 22px;
+            padding-top: 3px;
+            &-search{
+                background-color: #edf1f4;
+                border-radius: 50px;
+                height: 50px;
+                width: 50px;
+                cursor: pointer;
+                img{
+                    transform: translateY(85%);
+                    margin: 0 auto;
+                }
+            }
+        }
+        &__num{
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background-color: #fff;
+            font-size: 11px;
+            line-height: 18px;
+            text-align: center;
+            top: -6px;
+            right: -7px;
+        }
+        &__pannel{
+            height: 50px;
+            padding: 0 45px;
+            width: 180px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #fcd7b6;
+            border-radius: 50px;
+        }
+        .btn__user{
+            display: none;
+            @extend %btn-user;
+            img{
+                top: 68px;
+                transform: translateX(10px)
+            }
+        }
+        .btn__main{
+             @extend %btn-user;
+             top: 112px;
+             display: none;
+        }
+    }
+}
+

@@ -1,0 +1,65 @@
+$main: #243f4d;
+$title: #191919;
+$accent:#a3bbc8;
+$noaccent:#8b8b8b;
+$bgc: #feefe2;
+$bgc-blue:#fbfbfb;
+
+%btn{
+    padding: 12px 26px;
+    color: #fff;
+    background-color: $accent;
+    @extend %rubik-400;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+%btn-user{
+    background-color: $accent;
+    border-radius: 50px;
+    height: 50px;
+    width: 50px;
+    cursor: pointer;
+    border: none;
+    img{
+        position: absolute;
+        width: 20px;
+        transform: translateX(10px);
+    }
+}
+
+%checkbox-hidden{
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    position: absolute;
+}
+
+%dmsans-400{
+    font-family: 'DMSans-Regular', sans-serif;
+    font-weight: 400;
+}
+%dmsans-700{
+    font-family: 'DMSans-Bold', sans-serif;
+    font-weight: 700;
+}
+%poppins-700{
+    font-family: 'Poppins-Bold', sans-serif;
+    font-weight: 700;
+}
+%rubik-500{
+    font-family: 'Rubik-Medium', sans-serif;
+    font-weight: 500;
+}
+%rubik-400{
+    font-family: 'Rubik-Regular', sans-serif;
+    font-weight: 400;
+}
+@function max($numbers...) {
+  @return m#{a}x(#{$numbers});
+}
+@function min($numbers...) {
+  @return m#{i}n(#{$numbers});
+}

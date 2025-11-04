@@ -1,0 +1,96 @@
+.footer{
+    margin: 0 285px;
+    &-top{
+        display: flex;
+        align-items: start;
+        justify-content: space-between;
+        padding: 37px 0;
+        border-bottom: 1px solid #dae4e9;
+        &__item{
+            margin-bottom: 15px;
+            font-size: 14px;
+            color: $noaccent;
+            &:last-child{
+                margin-bottom: 0;
+            }
+        }
+        .contacts{
+            margin-bottom: 15px;
+            &:last-child{
+              margin-bottom: 0;
+            }
+        }
+        &__logo{
+            transform: translateY(-17px);
+        }
+        &__contacts{
+            width: 195px;
+            a{
+                color: $noaccent;
+                display: block;
+            }
+        }
+        &__title{
+            @extend %dmsans-700;
+            font-size: 16px;
+            color: #1f2044;
+            text-transform: uppercase;
+            margin-bottom: 23px;
+        }
+        &__form{
+            width: 280px;
+            &-item{
+                display: flex;
+                align-items: center;
+            }
+            &-input{
+                height: 38px;
+                width: 170px;
+                padding: 16px;
+                color: #234969;
+                font-size: 12px;
+                background-color: #fef7f0;
+                border: none;
+
+            }
+            &-btn{
+                margin-left: 4px;
+                height: 38px;
+                width: 100px;
+                text-align: center;
+                @extend %dmsans-400;
+                font-size: 14px;
+                color: #fff;
+                background-color: $accent;
+                border: none;
+                cursor: pointer;
+            }
+        }
+        &__text{
+            margin-bottom: 34px;
+            color: $noaccent;
+            font-size: 14px;
+        }
+    }
+    &-bottom{
+        @extend %rubik-400;
+        font-size: 14px;
+        color: $noaccent;
+        &__menu{
+            display: flex;
+            justify-content: space-between;
+            padding: 34px 0;
+        }
+        &__list{
+            display: flex;
+        }
+        &__item{
+            border-right: 1px solid $noaccent;
+            padding: 0 17px;
+            &:last-child{
+                border-right: none;
+                padding-right: 0;
+            }
+        }
+    }
+}

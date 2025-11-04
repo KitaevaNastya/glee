@@ -1,0 +1,86 @@
+.contact{
+    &__inner{
+        text-align: center;
+        padding: 116px 0 71px;
+    }
+    &__wrapper{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        &-title{
+            @extend %dmsans-700;
+            color: $title;
+            font-size: 20px;
+            margin-bottom: 26px;
+        }
+        &-text{
+            color: #565872;
+            line-height: 30px;
+        }
+    }
+    &__title{
+        color:$accent;
+        @extend %poppins-700;
+        margin-bottom: 8px;
+    }
+    &__subtitle{
+        @extend %dmsans-700;
+        color: $main;
+        font-size: 35px;
+    }
+    &__box{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 385px;
+        width: 370px;
+        background-color: $bgc-blue;
+
+        margin-top: 74px;
+        padding-bottom: 38px;
+        &:hover{
+            border: 1px solid #c8d6de;
+        }
+    }
+}
+.connect{
+    display: flex;
+    justify-content: center;
+    gap: 51px;
+    padding-bottom: 87px;
+    &__form{
+        width: 620px;
+        height: 322px;
+    }
+    &__form-box{
+        display: flex;
+        justify-content: space-between;
+    }
+    &__textarea{
+        height: 174px;
+        padding: 18px;
+        margin-top: 25px;
+        width: 100%;
+        border: none;
+        background-color: $bgc-blue;
+    }
+    &__input{
+        padding: 18px;
+        background-color: $bgc-blue;
+        border: none;
+        width: 300px;
+        gap: 20px;
+    }
+    &__btn{
+        margin-top: 25px;
+        width: 200px;
+        height: 50px;
+        border: none;
+        border-radius: 5px;
+        background-color: rgb(163, 187, 200);
+        color: #fff;
+        @extend %rubik-400;
+        text-transform: uppercase;
+    }
+}

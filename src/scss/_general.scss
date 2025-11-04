@@ -1,0 +1,25 @@
+html,
+body {
+    height: 100%;
+}
+
+
+body{
+    font-size: 16px;
+    line-height: 26px;
+    @extend %dmsans-700;
+    color: $second-color;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.main{
+    flex-grow: 1;
+}
+
+.container{
+    max-width: 1770px;
+    margin: 0 auto;
+    padding: 0 15px;
+}

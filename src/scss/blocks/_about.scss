@@ -1,0 +1,187 @@
+.mission{
+    &__inner{
+        min-height: 918px;
+        display: flex;
+        padding: 120px 201px;
+    }
+    &__descr{
+        max-width: 600px;
+        padding: 85px 0 0 50px;
+        &-title{
+            @extend %rubik-400;
+            padding-left: 28px;
+        }
+    }
+    .text{
+        padding-top: 15px;
+        color: $main;
+
+    }
+    &__img{
+        max-width: 570px;
+    }
+    &__box{
+        margin-top: 83px 0;
+        display: flex;
+        align-items: end;
+    }
+    &__subtitle{
+        margin: 50px 0 35px;
+        @extend %dmsans-700;
+        font-size: 36px;
+        color: $main;
+        
+    }
+    &__descr-text{
+        padding-bottom: 58px;
+        line-height: 30px;
+        border-bottom: 1px solid #ebeef3;
+    }
+    &__success{
+        display: flex;
+        width: 126px;
+        align-items: center;
+        gap: 9px;
+        &-box{
+            width: 515px;
+            display: flex;
+            margin-top: 42px;
+            gap: 44px;
+        }
+        &-amount{
+            @extend %dmsans-700;
+            font-size: 36px;
+        }
+        &-text{
+            @extend %dmsans-700;
+            color: #4c4c4c;
+            text-align: center;
+        }
+    }
+}
+.statistics{
+    height: 320px;
+    background-color: $bgc;
+    &__items{
+        padding: 85px 201px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    &__item{
+        text-align: center;
+        &-img{
+            height: 54px;
+            display: flex;
+            justify-content: center;
+        }
+        &-amount{
+            margin-top: 15px;
+            @extend %dmsans-700;
+            font-size: 36px;
+        }
+        &-text{
+            margin-top: 19px;
+            font-size: 18px;
+            @extend %dmsans-700;
+        }
+    }
+}
+.team{
+    padding: 120px 201px;
+    &__inner{
+        display: flex;
+        justify-content: space-around;
+    }
+    &__descr{
+        width: 305px;
+    }
+    &__items{
+        min-height: 811px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        padding-left: 100px;
+        &-img{
+            width: 370px;
+        }
+        &-item{
+            position: relative;
+        }
+    }
+    &__title{
+        @extend %dmsans-700;
+        font-size: 26px;
+        margin-bottom: 31px;
+    }
+    &__text{
+        @extend %rubik-500;
+        line-height: 30px;
+        margin-bottom: 40px;
+    }
+    &__btn{
+        width: 170px;
+        height: 50px;
+        background-color: $accent;
+        border: none;
+        @extend %poppins-700;
+        color: #fff;
+        text-align: left;
+        padding-left: 19px;
+        position: relative;
+        border-radius: 5px;
+        cursor: pointer;
+        &::after{
+            content: '';
+            background-image: url(../../img/arrow-white.svg);
+            width: 16px;
+            height: 12px;
+            position: absolute;
+            right: 19px;
+            top: 20px;
+        }
+    }
+    &__item{
+        &-wrapper{
+            gap: 34px;
+            display: flex;
+            width: 323px;
+            height: 113px;
+            background-color: #fff;
+            box-shadow: 0px 6px 57px 0px rgba(37, 37, 37, 0.05);
+            position: absolute;
+            bottom: -9px;
+        }
+        &-icon{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 27px;
+        }
+        &-name{
+            padding: 30px 0 11px 24px;
+        }
+        &-inst, &-google{
+            background-color: #f6f6f6;
+            // box-shadow: 0px 6px 57px 0px rgba(37, 37, 37, 0.05);
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        &-title{
+            @extend %dmsans-700;
+            font-size: 22px;
+            line-height: 26px;
+            color: #436372;
+        }
+        &-text{
+            color: #a5a6b4;
+            @extend %rubik-500;
+            line-height: 30px;
+        }
+    }
+}
+

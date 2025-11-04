@@ -1,0 +1,37 @@
+.breadcrumbs{
+    padding: 34px 0;
+    background-color: #edf1f4;
+    text-align: center;
+    &__title{
+        @extend %rubik-400;
+        font-size: 36px;
+        line-height: 24px;
+        margin-bottom: 21px;
+    }
+    &__list{
+        display: inline-flex;
+        justify-content: center;
+    }
+    &__item{
+        color: $noaccent;
+        margin-right: 20px;
+        position: relative;
+        &:last-child{
+            margin: 0;
+        }
+        &::after{
+            content: '/';
+            position: absolute;
+            right: -15px;
+        }
+        &:last-child{
+            color: $main;
+            &::after{
+                display: none;
+            }
+        }
+    }
+    &__link{
+        color: inherit;
+    }
+}

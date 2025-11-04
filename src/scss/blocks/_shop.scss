@@ -1,0 +1,270 @@
+.shop{
+    position: relative;
+    padding: 50px 201px;
+    &__inner{
+        display: flex;
+        justify-content: center;
+    }
+    &__filter{
+        min-width: 270px;
+        margin-right: 50px;
+        &-title{
+            text-transform: uppercase;
+            margin: 20px 0;
+            font-size: 18px;
+        }
+        &-label{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+         }
+        &-box, &-box1{
+            height: 45px;
+            width: 100%;
+            position: relative;
+        }
+        &-box::after{
+            content: '';
+            position: absolute;
+            right: 22px;
+            top: 15px;
+            width: 6px;
+            height: 11px;
+            background-image: url(../../img//next.png);
+        }
+        &-box1{
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding-right: 14px;
+        }
+        &-input{
+            @extend %checkbox-hidden;
+            &:checked + .checked{
+                background-color: $bgc;
+            }
+        }
+        &-text{
+            display: inline-block;
+            padding: 10px 20px 0 15px;
+        }
+        &-item{
+            display: flex;
+            align-items: center;
+            padding: 15px 0;
+            gap: 16px;
+            img{
+                height: 70px;
+                width: 70px;
+                object-fit: contain;
+            }
+        }
+        &-descr{
+            width: 185px;
+            padding: 6px 0;
+        }
+        &-recent{
+            @extend %rubik-400;
+            font-size: 14px;
+            line-height: 18px;
+        }
+        &-price{
+            font-size: 12px;
+            color: $noaccent;
+        }
+        .star{
+             padding: 5px 0;
+        }
+    }
+    &__view{
+        margin: 20px 0px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        &-buttons{
+            align-items: center;
+            display: flex;
+        }
+        &-btn{
+            height: 30px;
+            display: flex;
+            align-items: center;
+            padding: 5px;
+            margin: 0 10px;
+            border: none;
+            background-color: transparent;
+            cursor: pointer;
+            path{
+                fill: $noaccent;
+            }
+            &--active{
+                path{
+                    fill: $accent;
+                }
+            }
+        }
+        &-text{
+            margin-right: 20px;
+            color: $noaccent;
+        }
+        .jq-selectbox{
+            &__select{
+                height: 16px;
+                padding: 0 30px 0 10px;
+                font-size: 14px;
+                line-height: 30px;
+                color: $noaccent;
+                &:hover{
+                    background: transparent;
+                }
+            }
+        }
+        .jq-selectbox{
+            position: relative;
+        }
+        .jq-selectbox__dropdown ul{
+            padding: 10px;
+            font-size: 14px;
+            color: $noaccent;
+            position: absolute;
+            top: 8px;
+        }
+        .jq-selectbox__trigger-arrow{
+            position: absolute;
+            background-image: url('../../img/angle-downl.svg') ;
+            top: 10px;
+            right: 13px;
+            width: 11px;
+            height: 10px;
+
+        }
+    }
+    &__items{
+        display: flex;
+        flex-direction: column;
+        &--grid{
+            display: grid;
+            grid-template-columns:repeat(3, 1fr);
+            gap: 50px;
+            flex-direction:row;
+        }
+    }
+    &__item{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 18px;
+        &-img{
+            width: 380px;
+            height: 450px;
+            border: 1px solid $bgc;
+            margin: 0 50px 0 0;
+            padding:  40px;
+            display: flex;
+            align-items: center;
+            object-fit: contain;
+            box-shadow: inset 0px 0px 10px rgba(37, 37, 37, .05);
+        }
+    }
+    .shop__items{
+        &.shop__item--grid{
+            width: 270px;
+            gap: 50px;
+        }
+        .shop__item{
+        &.shop__item--grid{
+            flex-direction: column;
+            text-align: center;
+            .shop__item-img {
+                width: 270px;
+                height: 300px;
+                margin: auto;
+            }
+            .shop__descr .star {
+            margin: 0 auto;
+            }
+            .shop__descr{
+                width: 270px;
+                    &-title {
+                        margin-top: 8px;
+                        font-size: 16px;
+                        text-align: center;
+                    }
+                    &-price{
+                        font-size: 16px;
+                        text-align: center;
+                        margin: 0 0 10px 0;
+                    }
+                    &-text, &-btn{
+                        display: none;
+                    }
+            }
+        }
+        }
+    }
+    &__descr{
+        max-width: 430px;
+        &-title{
+            margin-top: 85px;
+            font-size: 40px;
+        }
+        &-rateo{
+            padding: 25px 0;
+        }
+        &-text{
+            font-size: 16px;
+            line-height: 30px;
+            padding: 15px 0;
+        }
+        &-price{
+            font-size: 30px;
+            margin: 10px 0;
+        }
+        &-btn{
+            display: block;
+            margin-top: 30px;
+            border-radius: 5px;
+            background-color: $accent;
+            width: 208px;
+            height: 50px;
+            color: #fff;
+            text-transform: uppercase;
+            text-align: center;
+            padding-top: 16px;
+        }
+        .star{
+             padding: 10px 0;
+        }
+    }
+    &__price-btn{
+            @extend %btn;
+            margin: 25px 0;
+    }
+    .btn-filter{
+        display: none;
+        padding: 10px 0 0 10px;
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        background-color: #edf1f4;
+        path{
+            fill: #fff;
+        }
+    }
+    .irs--flat .irs-bar, .irs-handle>i:first-child{
+        background-color: #a3bbc8;
+    }
+    .irs-to, .irs-from{
+        background-color: #a3bbc8;
+        font-size: 12px;
+        padding: 3px 8px;
+    }
+    .irs--flat .irs-single{
+        background-color: $accent;
+        padding: 2px 5px;
+    }
+}
